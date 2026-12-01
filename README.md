@@ -8,7 +8,9 @@ An **ESP32-CAM** streams MJPEG video to your browser and runs face detection on 
 
 Part security camera, part robotics demo, part "why is my desk staring at me?"
 
-📖 **Full build guide:** [ESP32 Turret: Face Tracking + Live Wi-Fi Stream on Instructables](https://www.instructables.com/ESP32-Turret-Face-Tracking-Live-Wi-Fi-Stream/): **13,610 views · 103 favorites · ⭐ Featured**
+📖 **Full build guide:** [ESP32 Turret: Face Tracking + Live Wi-Fi Stream on Instructables](https://www.instructables.com/ESP32-Turret-Face-Tracking-Live-Wi-Fi-Stream/): 
+
+**13,610 views · 103 favorites ·⭐ Featured**
 
 ## On Instructables
 
@@ -81,7 +83,7 @@ STL files are in [`hardware/stl/`](hardware/stl):
 Recommended settings (PLA, Ultimaker Cura):
 
 - 0.2 mm layer height
-- 15–25% infill
+- 15-25% infill
 - Supports only where needed (I used three)
 
 ### Assembly
@@ -153,11 +155,11 @@ The two sketches need **different** ESP32 core versions. The camera sketch uses 
 | Setting | Sketch | Default | Effect |
 |---|---|---|---|
 | `Kp` | turret | `0.06` | Higher = faster response, lower = calmer |
-| `smooth` | turret | `0.35` | 0–1, higher = snappier motion |
+| `smooth` | turret | `0.35` | 0-1, higher = snappier motion |
 | `deadband` | both | `6` px | Ignore small errors to reduce jitter |
 | `invertTilt` | turret | `false` | Flip if tilt moves the wrong way |
-| `JPEG_QUALITY_NUM` | camera | `22` | Lower = fewer compression artifacts (18–28 is a good range) |
-| `DETECT_EVERY_MS` | camera | `250` | Face detection interval (200–400) |
+| `JPEG_QUALITY_NUM` | camera | `22` | Lower = fewer compression artifacts (18-28 is a good range) |
+| `DETECT_EVERY_MS` | camera | `250` | Face detection interval (200-400) |
 | `SEND_EVERY_MS` | camera | `50` | ESP-NOW send interval (20 Hz) |
 
 ## Troubleshooting
@@ -208,6 +210,6 @@ The two sketches need **different** ESP32 core versions. The camera sketch uses 
 
 ## License
 
-© 2025–2026 gcorica. All rights reserved.
+© 2025-2026 gcorica. All rights reserved.
 
 This repository is shared for viewing only. No license is granted to copy, modify, or redistribute the code, CAD files, or images without permission.
